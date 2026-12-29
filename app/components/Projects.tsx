@@ -1,6 +1,6 @@
 import { ExternalLink } from "lucide-react";
 import { FaGithub } from "react-icons/fa6";
-import { SearchIcon, BuildIcon, TrendIcon, TruckIcon, CloudIcon, DatabaseIcon, RestaurantIcon, FilmIcon, CarFrontIcon } from "./Icons";
+import { SearchIcon, BuildIcon, TrendIcon, TruckIcon, CloudIcon, DatabaseIcon, RestaurantIcon, FilmIcon, CarFrontIcon, BrainIcon, GlobeIcon, PaletteIcon } from "./Icons";
 
 type Project = {
   name: string;
@@ -24,6 +24,7 @@ const projects: Project[] = [
     category: "AI / Data",
     icon: SearchIcon,
     color: "#6c63ff",
+    github: "https://github.com/Al-Karid/arti-rag",
   },
   {
     name: "Internal Business Automation Platform",
@@ -42,6 +43,7 @@ const projects: Project[] = [
     category: "Mobile / Cloud",
     icon: TrendIcon,
     color: "#ff6584",
+    github: "https://github.com/Al-Karid/stocks-mobile",
   },
   {
     name: "Heavy Cargo Delivery Platform",
@@ -87,7 +89,7 @@ const projects: Project[] = [
     category: "AI / Web",
     icon: FilmIcon,
     color: "#ffc83c",
-    github: "https://github.com/Al-Karid",
+    github: "https://github.com/Al-Karid/recomsys",
   },
   {
     name: "Taxi Driver Mobile Application",
@@ -97,6 +99,67 @@ const projects: Project[] = [
     category: "Mobile",
     icon: CarFrontIcon,
     color: "#ff6584",
+    github: "https://github.com/Al-Karid/taximan-driver",
+  },
+  {
+    name: "WABA Data Lakehouse",
+    description:
+      "Multi-country banking & insurance data lakehouse (Artefact Data Engineer challenge): batch and streaming ingestion with Spark, Iceberg, Trino, Kafka, NiFi and Airflow, Superset dashboards, Keycloak role-based governance and a Kubernetes/Helm deployment.",
+    tech: ["Python", "Apache Spark", "Apache Iceberg", "Trino", "Kafka", "NiFi", "Airflow", "MinIO", "Docker", "Kubernetes"],
+    category: "Data Engineering",
+    icon: DatabaseIcon,
+    color: "#6c63ff",
+    github: "https://github.com/Al-Karid/waba-data-lakehouse",
+  },
+  {
+    name: "Mobile Agent Studio",
+    description:
+      "Mobile cockpit that drives a coding agent from the phone: an Expo app sends a prompt to a Next.js + SQLite orchestrator, which runs the agent and opens the generated app in Expo Go.",
+    tech: ["Expo", "React Native", "Next.js", "TypeScript", "SQLite", "SSE"],
+    category: "AI / Mobile",
+    icon: BrainIcon,
+    color: "#43e97b",
+    github: "https://github.com/Al-Karid/mobile-agent-studio",
+  },
+  {
+    name: "ArtiGPT Chat Interface",
+    description:
+      "Nuxt 3 chat interface for an LLM assistant: conversation view, Pinia state, and a SQLite database through Sequelize.",
+    tech: ["Nuxt 3", "Vue", "Pinia", "Sequelize", "SQLite", "Tailwind CSS"],
+    category: "AI / Web",
+    icon: BrainIcon,
+    color: "#ff6584",
+    github: "https://github.com/Al-Karid/artigpt-ui",
+  },
+  {
+    name: "Delivroom — Delivery Platform",
+    description:
+      "Delivery platform with a Next.js landing page (Play Store / App Store links, features, contact) and an Expo/React Native app for partners, users and vehicles backed by Supabase.",
+    tech: ["Next.js", "Expo", "React Native", "TypeScript", "Supabase"],
+    category: "Mobile / Web",
+    icon: TruckIcon,
+    color: "#ffc83c",
+    github: "https://github.com/Al-Karid/delivroom-dila",
+  },
+  {
+    name: "Dahion Concepts — E-commerce Storefront",
+    description:
+      "Nuxt 3 storefront for an Abidjan fashion brand (monochrome T-shirts and premium jeans): category and product pages backed by AWS DynamoDB.",
+    tech: ["Nuxt 3", "Vue", "TypeScript", "AWS DynamoDB", "Tailwind CSS"],
+    category: "Web",
+    icon: PaletteIcon,
+    color: "#43e97b",
+    github: "https://github.com/Al-Karid/bbn-dropship",
+  },
+  {
+    name: "Revalys Data Services Website",
+    description:
+      "Corporate website for a data, BI and AI consulting firm: static HTML/CSS pages for services, about, contact and legal notices.",
+    tech: ["HTML", "CSS", "JavaScript"],
+    category: "Web",
+    icon: GlobeIcon,
+    color: "#6c63ff",
+    github: "https://github.com/Al-Karid/revalys-web",
   },
 ];
 
