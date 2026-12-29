@@ -1,6 +1,6 @@
 import { ExternalLink } from "lucide-react";
 import { FaGithub } from "react-icons/fa6";
-import { SearchIcon, BuildIcon, TrendIcon, TruckIcon, CloudIcon, DatabaseIcon, RestaurantIcon, FilmIcon, CarFrontIcon, BrainIcon, GlobeIcon, PaletteIcon } from "./Icons";
+import { SearchIcon, BuildIcon, TrendIcon, TruckIcon, CloudIcon, DatabaseIcon, RestaurantIcon, FilmIcon, CarFrontIcon, BrainIcon } from "./Icons";
 
 type Project = {
   name: string;
@@ -140,26 +140,6 @@ const projects: Project[] = [
     icon: TruckIcon,
     color: "#ffc83c",
     github: "https://github.com/Al-Karid/delivroom-dila",
-  },
-  {
-    name: "Dahion Concepts — E-commerce Storefront",
-    description:
-      "Nuxt 3 storefront for an Abidjan fashion brand (monochrome T-shirts and premium jeans): category and product pages backed by AWS DynamoDB.",
-    tech: ["Nuxt 3", "Vue", "TypeScript", "AWS DynamoDB", "Tailwind CSS"],
-    category: "Web",
-    icon: PaletteIcon,
-    color: "#43e97b",
-    github: "https://github.com/Al-Karid/bbn-dropship",
-  },
-  {
-    name: "Revalys Data Services Website",
-    description:
-      "Corporate website for a data, BI and AI consulting firm: static HTML/CSS pages for services, about, contact and legal notices.",
-    tech: ["HTML", "CSS", "JavaScript"],
-    category: "Web",
-    icon: GlobeIcon,
-    color: "#6c63ff",
-    github: "https://github.com/Al-Karid/revalys-web",
   },
 ];
 
