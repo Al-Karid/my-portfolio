@@ -1,37 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://me.revalys.com/</loc>
+    <loc>https://al-karid.github.io/my-portfolio/</loc>
     <lastmod>2026-05-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://me.revalys.com/#experience</loc>
+    <loc>https://al-karid.github.io/my-portfolio/#experience</loc>
     <lastmod>2026-05-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://me.revalys.com/#skills</loc>
+    <loc>https://al-karid.github.io/my-portfolio/#skills</loc>
     <lastmod>2026-05-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://me.revalys.com/#projects</loc>
+    <loc>https://al-karid.github.io/my-portfolio/#projects</loc>
     <lastmod>2026-05-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://me.revalys.com/#education</loc>
+    <loc>https://al-karid.github.io/my-portfolio/#education</loc>
     <lastmod>2026-05-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://me.revalys.com/#contact</loc>
+    <loc>https://al-karid.github.io/my-portfolio/#contact</loc>
     <lastmod>2026-05-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

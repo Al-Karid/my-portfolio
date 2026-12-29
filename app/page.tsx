@@ -14,11 +14,10 @@ export default function Home() {
     "@context": "https://schema.org",
     "@type": "Person",
     name: "Alassane CISSE",
-    url: "https://me.revalys.com",
-    image: "https://me.revalys.com/me.jpeg",
+    url: "https://al-karid.github.io/my-portfolio",
+    image: "https://al-karid.github.io/my-portfolio/me.jpeg",
     jobTitle: "Data Scientist | Software Engineer | DevOps Engineer",
     email: "grencisse@gmail.com",
-    telephone: "+225 ** ** ** ** **",
     location: {
       "@type": "Place",
       name: "Abidjan, Côte d'Ivoire",

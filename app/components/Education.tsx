@@ -1,4 +1,6 @@
 import Image from "next/image";
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "/my-portfolio";
+
 import { GraduationIcon, CodeIcon, LightbulbIcon, GlobeIcon, PaletteIcon } from "./Icons";
 
 const education = [
@@ -61,7 +63,7 @@ export default function Education() {
                 {edu.logo ? (
                   <div className="w-14 h-14 shrink-0 bg-white/5 rounded-lg p-2 border border-white/10">
                     <Image
-                      src={edu.logo}
+                      src={`${basePath}${edu.logo}`}
                       alt={edu.school}
                       width={56}
                       height={56}

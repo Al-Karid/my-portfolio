@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://me.revalys.com"),
+  metadataBase: new URL("https://al-karid.github.io/my-portfolio"),
   title: "Alassane CISSE | Data Scientist · Software Engineer · DevOps | Portfolio",
   description: "Experienced Data Scientist, Data Engineer, Full-Stack Software Developer, and DevOps Engineer with 5+ years of expertise. Specialized in machine learning, data pipelines, cloud infrastructure, and scalable application development. Available for remote opportunities.",
   keywords: [
@@ -54,12 +54,12 @@ export const metadata: Metadata = {
   robots: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
   openGraph: {
     type: "website",
-    url: "https://me.revalys.com",
+    url: "https://al-karid.github.io/my-portfolio",
     title: "Alassane CISSE | Data Scientist · Software Engineer · DevOps",
     description: "Portfolio of an experienced Data Scientist, Engineer, and DevOps specialist with proven expertise in machine learning, cloud infrastructure, and scalable applications.",
     images: [
       {
-        url: "/og-image.jpg",
+        url: "https://al-karid.github.io/my-portfolio/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Alassane CISSE - Portfolio",
@@ -72,10 +72,10 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Alassane CISSE | Data Scientist · Software Engineer · DevOps",
     description: "Experienced Data Scientist, Engineer, and DevOps specialist. 5+ years building ML solutions, data pipelines, and scalable systems.",
-    images: ["/og-image.jpg"],
+    images: ["https://al-karid.github.io/my-portfolio/og-image.jpg"],
   },
   alternates: {
-    canonical: "https://me.revalys.com",
+    canonical: "https://al-karid.github.io/my-portfolio",
   },
 };
 

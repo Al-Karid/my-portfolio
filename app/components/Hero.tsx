@@ -1,6 +1,8 @@
 import Image from "next/image";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { FaDev } from "react-icons/fa6";
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "/my-portfolio";
+
 
 export default function Hero() {
   const socialLinks = [
@@ -125,7 +127,7 @@ export default function Hero() {
           {/* Photo */}
           <div className="relative w-60 h-72 sm:w-72 sm:h-80 lg:w-[320px] lg:h-95">
             <Image
-              src="/me.jpeg"
+              src={`${basePath}/me.jpeg`}
               alt="Alassane CISSE"
               fill
               priority

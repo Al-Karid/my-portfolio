@@ -2,6 +2,8 @@
 
 import { useState } from "react";
 import Image from "next/image";
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "/my-portfolio";
+
 
 type CVType = "all" | "data" | "software" | "devops";
 
@@ -140,7 +142,7 @@ export default function Experience() {
                       {exp.logo && (
                         <div className="w-16 h-16 shrink-0 bg-white/5 rounded-lg p-2 border border-white/10">
                           <Image
-                            src={exp.logo}
+                            src={`${basePath}${exp.logo}`}
                             alt={exp.company}
                             width={64}
                             height={64}
